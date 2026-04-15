@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="540" viewBox="0 0 880 540">
+<rect width="100%" height="100%" fill="#fcfbf7"/>
+<text x="440.0" y="28" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202020">FINUFFT 3D amortized scaling on worker7024</text>
+<line x1="80" y1="50" x2="80" y2="470" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="470" x2="850" y2="470" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="470.0" x2="850" y2="470.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="474.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">0</text>
+<line x1="80" y1="365.0" x2="850" y2="365.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="369.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">9547</text>
+<line x1="80" y1="260.0" x2="850" y2="260.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="264.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">19094</text>
+<line x1="80" y1="155.0" x2="850" y2="155.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="159.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">28642</text>
+<line x1="80" y1="50.0" x2="850" y2="50.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="54.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">38189</text>
+<line x1="80.0" y1="50" x2="80.0" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="80.0" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">1</text>
+<line x1="165.55555555555554" y1="50" x2="165.55555555555554" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="165.55555555555554" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">2</text>
+<line x1="251.11111111111111" y1="50" x2="251.11111111111111" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="251.11111111111111" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">4</text>
+<line x1="336.6666666666667" y1="50" x2="336.6666666666667" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="336.6666666666667" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">8</text>
+<line x1="422.22222222222223" y1="50" x2="422.22222222222223" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="422.22222222222223" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">16</text>
+<line x1="507.77777777777777" y1="50" x2="507.77777777777777" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="507.77777777777777" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">24</text>
+<line x1="593.3333333333334" y1="50" x2="593.3333333333334" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="593.3333333333334" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">32</text>
+<line x1="678.8888888888889" y1="50" x2="678.8888888888889" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="678.8888888888889" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">48</text>
+<line x1="764.4444444444445" y1="50" x2="764.4444444444445" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="764.4444444444445" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">64</text>
+<line x1="850.0" y1="50" x2="850.0" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="850.0" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">96</text>
+<line x1="678.8888888888889" y1="50" x2="678.8888888888889" y2="470" stroke="#666" stroke-dasharray="6 4" stroke-width="1.5"/>
+<text x="684.8888888888889" y="66" text-anchor="start" font-size="12" font-family="sans-serif" fill="#555">one socket</text>
+<text x="465.0" y="532" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#333">Threads</text>
+<text x="20" y="260.0" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#333" transform="rotate(-90 20,260.0)">Amortized Mean Time (ms)</text>
+<polyline fill="none" stroke="#d04a02" stroke-width="3" points="80.0,171.8 165.6,316.0 251.1,388.0 336.7,418.4 422.2,437.3 507.8,445.4 593.3,442.9 678.9,450.0 764.4,448.1 850.0,450.0"/>
+<circle cx="80.0" cy="171.8" r="4.5" fill="#d04a02"/>
+<circle cx="165.6" cy="316.0" r="4.5" fill="#d04a02"/>
+<circle cx="251.1" cy="388.0" r="4.5" fill="#d04a02"/>
+<circle cx="336.7" cy="418.4" r="4.5" fill="#d04a02"/>
+<circle cx="422.2" cy="437.3" r="4.5" fill="#d04a02"/>
+<circle cx="507.8" cy="445.4" r="4.5" fill="#d04a02"/>
+<circle cx="593.3" cy="442.9" r="4.5" fill="#d04a02"/>
+<circle cx="678.9" cy="450.0" r="4.5" fill="#d04a02"/>
+<circle cx="764.4" cy="448.1" r="4.5" fill="#d04a02"/>
+<circle cx="850.0" cy="450.0" r="4.5" fill="#d04a02"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="3" points="80.0,81.1 165.6,350.1 251.1,410.2 336.7,427.5 422.2,446.3 507.8,454.6 593.3,451.6 678.9,457.4 764.4,453.3 850.0,457.1"/>
+<circle cx="80.0" cy="81.1" r="4.5" fill="#1f77b4"/>
+<circle cx="165.6" cy="350.1" r="4.5" fill="#1f77b4"/>
+<circle cx="251.1" cy="410.2" r="4.5" fill="#1f77b4"/>
+<circle cx="336.7" cy="427.5" r="4.5" fill="#1f77b4"/>
+<circle cx="422.2" cy="446.3" r="4.5" fill="#1f77b4"/>
+<circle cx="507.8" cy="454.6" r="4.5" fill="#1f77b4"/>
+<circle cx="593.3" cy="451.6" r="4.5" fill="#1f77b4"/>
+<circle cx="678.9" cy="457.4" r="4.5" fill="#1f77b4"/>
+<circle cx="764.4" cy="453.3" r="4.5" fill="#1f77b4"/>
+<circle cx="850.0" cy="457.1" r="4.5" fill="#1f77b4"/>
+<line x1="670" y1="62" x2="694" y2="62" stroke="#d04a02" stroke-width="3"/>
+<text x="702" y="66" font-size="13" font-family="sans-serif" fill="#333">3D Type-1</text>
+<line x1="670" y1="84" x2="694" y2="84" stroke="#1f77b4" stroke-width="3"/>
+<text x="702" y="88" font-size="13" font-family="sans-serif" fill="#333">3D Type-2</text>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="540" viewBox="0 0 880 540">
+<rect width="100%" height="100%" fill="#fcfbf7"/>
+<text x="440.0" y="28" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202020">Default vs NUMA-aware placement at 48 and 96 threads</text>
+<line x1="80" y1="50" x2="80" y2="470" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="470" x2="850" y2="470" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="470.0" x2="850" y2="470.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="474.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">0</text>
+<line x1="80" y1="365.0" x2="850" y2="365.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="369.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">500</text>
+<line x1="80" y1="260.0" x2="850" y2="260.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="264.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">1000</text>
+<line x1="80" y1="154.99999999999994" x2="850" y2="154.99999999999994" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="158.99999999999994" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">1501</text>
+<line x1="80" y1="50.0" x2="850" y2="50.0" stroke="#d8d3c8" stroke-width="1"/>
+<text x="72" y="54.0" text-anchor="end" font-size="12" font-family="sans-serif" fill="#444">2001</text>
+<line x1="80.0" y1="50" x2="80.0" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="80.0" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">48</text>
+<line x1="850.0" y1="50" x2="850.0" y2="470" stroke="#e8e2d7" stroke-width="1"/>
+<text x="850.0" y="512" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#444">96</text>
+<text x="465.0" y="532" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#333">Threads</text>
+<text x="20" y="260.0" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#333" transform="rotate(-90 20,260.0)">Amortized Mean Time (ms)</text>
+<polyline fill="none" stroke="#d04a02" stroke-width="3" points="80.0,89.0 850.0,88.2"/>
+<circle cx="80.0" cy="89.0" r="4.5" fill="#d04a02"/>
+<circle cx="850.0" cy="88.2" r="4.5" fill="#d04a02"/>
+<polyline fill="none" stroke="#d04a02" stroke-width="3" stroke-dasharray="7 5" points="80.0,130.8 850.0,166.1"/>
+<circle cx="80.0" cy="130.8" r="4.5" fill="#d04a02"/>
+<circle cx="850.0" cy="166.1" r="4.5" fill="#d04a02"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="3" points="80.0,229.7 850.0,224.0"/>
+<circle cx="80.0" cy="229.7" r="4.5" fill="#1f77b4"/>
+<circle cx="850.0" cy="224.0" r="4.5" fill="#1f77b4"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="3" stroke-dasharray="7 5" points="80.0,212.9 850.0,222.3"/>
+<circle cx="80.0" cy="212.9" r="4.5" fill="#1f77b4"/>
+<circle cx="850.0" cy="222.3" r="4.5" fill="#1f77b4"/>
+<line x1="670" y1="62" x2="694" y2="62" stroke="#d04a02" stroke-width="3"/>
+<text x="702" y="66" font-size="13" font-family="sans-serif" fill="#333">3D Type-1 bound</text>
+<line x1="670" y1="84" x2="694" y2="84" stroke="#d04a02" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="702" y="88" font-size="13" font-family="sans-serif" fill="#333">3D Type-1 default</text>
+<line x1="670" y1="106" x2="694" y2="106" stroke="#1f77b4" stroke-width="3"/>
+<text x="702" y="110" font-size="13" font-family="sans-serif" fill="#333">3D Type-2 bound</text>
+<line x1="670" y1="128" x2="694" y2="128" stroke="#1f77b4" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="702" y="132" font-size="13" font-family="sans-serif" fill="#333">3D Type-2 default</text>
+</svg>
